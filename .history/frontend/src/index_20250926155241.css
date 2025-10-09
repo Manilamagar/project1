@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "daisyui"{
+theme: light;
+} 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  /* margin: 0;
+  padding: 0; */
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}

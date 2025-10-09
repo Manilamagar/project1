@@ -1,0 +1,9 @@
+const express3 = require('express');
+const r3 = express3.Router();
+const sCtrl = require('../controllers/studentController');
+const auth3 = require('../middleware/auth');
+
+
+r3.post('/', auth3, sCtrl.createStudent);
+r3.get('/', auth3, sCtrl.getStudents);
+module.exports = r3;

@@ -1,0 +1,10 @@
+/* Tailwind directives removed for compatibility with standard CSS processors */
+/* If using Tailwind, ensure your build tool is configured correctly */
+
+
+* {
+  /* margin: 0;
+  padding: 0; */
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
