@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
-import { Menu as MenuIcon } from "lucide-react";
-import Logo from "../../assets/logo.png";
+import Logo from "../../assets/logo.jpg";
+import { MenuIcon } from "@heroicons/react/outline";
 
 const AddBook = () => {
   const navigate = useNavigate();

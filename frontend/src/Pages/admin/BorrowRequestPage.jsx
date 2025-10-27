@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import { Link, useNavigate } from "react-router-dom";
-import { MenuIcon } from "@heroicons/react/outline"; // example icon
-import Logo from "../../assets/logo.png";
+import { MenuIcon } from "@heroicons/react/outline";
+import Logo from "../../assets/logo.jpg";
 
 const BorrowRequestsPage = () => {
   const [requests, setRequests] = useState([]);
@@ -197,16 +197,11 @@ const BorrowRequestsPage = () => {
                   <td className="py-2 px-4 border-b">
                     {req.status === "Pending" && (
                       <div className="flex gap-2">
-                        <button
-                          onClick={() => handleAction(req._id, "accept")}
-                          className="px-3 py-1 bg-green-600 text-white rounded-lg hover:bg-green-700 transition"
-                        >
+                        <button onClick={() => handleAction(req._id, "accept")}
+                          className="px-3 py-1 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">
                           Accept
                         </button>
-                        <button
-                          onClick={() => handleAction(req._id, "decline")}
-                          className="px-3 py-1 bg-red-600 text-white rounded-lg hover:bg-red-700 transition"
-                        >
+                        <button onClick={() => handleAction(req._id, "decline")}className="px-3 py-1 bg-red-600 text-white rounded-lg hover:bg-red-700 transition">
                           Decline
                         </button>
                       </div>

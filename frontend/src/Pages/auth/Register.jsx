@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from "react";
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
-import Logo from "../../assets/logo.png";
+import Logo from "../../assets/logo.jpg";
 import { Link } from 'react-router-dom';
-import {  MenuIcon} from '@heroicons/react/outline';
+import { MenuIcon } from "@heroicons/react/outline";
+
 
 
 

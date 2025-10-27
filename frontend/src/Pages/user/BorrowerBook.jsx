@@ -1,8 +1,8 @@
 
 import React, { useEffect, useState } from "react";
 import axios from "axios";
-import Navbar from "../Navbar";
-import Footer from "../Footer";
+import Navbar from "../../Components/Navbar";
+import Footer from "../../Components/Footer";
 
 const BorrowerBook = () => {
   const [borrows, setBorrows] = useState([]);

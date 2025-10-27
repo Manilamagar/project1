@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import Navbar from "../../pages/User/Navbar";
-import Footer from "../../pages/User/Footer";
+import Navbar from "../../Components/Navbar";
+import Footer from "../../Components/Footer";
 
 const ContactUs = () => {
   const [formData, setFormData] = useState({

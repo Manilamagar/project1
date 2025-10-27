@@ -1,6 +1,8 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import { Lock } from "lucide-react"; // nice lock icon
+import { Lock } from "lucide-react";
+
+
 
 const NotFound = () => {
   const navigate = useNavigate();

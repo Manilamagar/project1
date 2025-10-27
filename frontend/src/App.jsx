@@ -1,5 +1,5 @@
 import {BrowserRouter, Routes, Route} from "react-router-dom";
-import Login from "./pages/Auth/Login";
+import Login from "../pages/Auth/Login";
 import NotFound from "./Pages/NotFound";
 import Register from "./pages/Auth/Register";
 import AdminDashboard from "./pages/Admin/AdminDashboard";
@@ -21,7 +21,7 @@ import { Profiler } from "react";
 // import ContactUs from './pages/User/Contact'
 // import BorrowerBook from './pages/User/BorrowerBook'
 // import ProfilePage from './pages/User/ProfilePage'
-// import ResetPassword from "./pages/Auth/ResetPassword";
+import ResetPassword from "../pages/Auth/ResetPassword";
 
 
 

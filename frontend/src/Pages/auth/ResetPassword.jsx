@@ -1,8 +1,9 @@
 import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import axios from 'axios';
-import { Menu as MenuIcon } from 'lucide-react';
-import Logo from '../../assets/logo.png';
+import Logo from '../../assets/logo.jpg';
+import { MenuIcon } from 'lucide-react';
+
 
 const ResetUserPassword = () => {
   const navigate = useNavigate();
@@ -110,29 +111,13 @@ const ResetUserPassword = () => {
           <form onSubmit={handleSubmit} className="space-y-6">
             <input
               type="email"
-              name="email"
-              placeholder="User Email"
-              value={formData.email}
-              onChange={handleChange}
-              required
-              className="w-full border-2 text-black border-blue-900 p-3 rounded-xl"
-            />
+              name="email" placeholder="User Email" value={formData.email} onChange={handleChange} required className="w-full border-2 text-black border-blue-900 p-3 rounded-xl"/>
 
-            <input
-              type="password"
-              name="newPassword"
-              placeholder="New Password"
-              value={formData.newPassword}
-              onChange={handleChange}
-              required
-              className="w-full border-2 text-black border-blue-900 p-3 rounded-xl"
-            />
+            <input type="password" name="newPassword" placeholder="New Password" value={formData.newPassword}
+              onChange={handleChange} required className="w-full border-2 text-black border-blue-900 p-3 rounded-xl"/>
 
             <button
-              type="submit"
-              disabled={loading}
-              className="w-full bg-blue-900 text-white py-3 rounded-xl hover:bg-blue-800 transition disabled:opacity-50"
-            >
+              type="submit" disabled={loading} className="w-full bg-blue-900 text-white py-3 rounded-xl hover:bg-blue-800 transition disabled:opacity-50">
               {loading ? 'Updating...' : 'Reset Password'}
             </button>
           </form>

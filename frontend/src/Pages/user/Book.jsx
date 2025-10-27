@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
-import Navbar from "./Navbar";
-import Footer from "./Footer";
+import Navbar from "../../Components/Navbar";
+import Footer from "../../Components/Footer";
 import axios from "axios";
 import { jwtDecode } from "jwt-decode"; // make sure you import it
 
@@ -21,7 +21,7 @@ const BookPage = () => {
     const fetchBooks = async () => {
       try {
         const token = localStorage.getItem("token");
-        const res = await axios.get("http://localhost:5000/api/books", {
+        const res = await axios.get("http://localhost:5001/api/books", {
           headers: { Authorization: `Bearer ${token}` },
         });
 
@@ -49,7 +49,7 @@ const handleBorrow = async (bookId) => {
     const userId = decoded.id; // 👈 extract userId from token
 
     const res = await axios.post(
-      "http://localhost:5000/api/borrows",
+      "http://localhost:5001/api/borrows",
       { bookId, userId }, // 👈 send both
       { headers: { Authorization: `Bearer ${token}` } }
     );

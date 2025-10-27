@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import { Link, useNavigate } from "react-router-dom";
-import Logo from "../../assets/logo.png"; // adjust path to your logo
-import { MenuIcon } from "@heroicons/react/outline"; // example icon
+import Logo from "../../assets/logo.jpg"; // adjust path to your logo
+import { MenuIcon } from "@heroicons/react/outline";
+
 
 const BooksPage = () => {
   const [books, setBooks] = useState([]);

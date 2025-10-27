@@ -1,7 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
-import Logo from "../../assets/logo.png";
+import Logo from "../../assets/logo.jpg";
 
 const Login = () => {
   const navigate = useNavigate();
@@ -32,32 +32,35 @@ const Login = () => {
     return true;
   };
 
-// ...existing code...
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!validateForm()) return;
-  
+
     const { email, password } = userData;
     setLoading(true);
-  
+
     try {
-      const res = await axios.post("/api/auth/login", { email, password });
-      const { token, role } = res.data;
+      // Use full backend URL if no Vite proxy is configured
+      const res = await axios.post("http://localhost:5000/api/auth/login", {
+        email,
+        password,
+      });
 
-     
+      const { token, user } = res.data;
+
+      // Store in localStorage
       localStorage.setItem("token", token);
-      // localStorage.setItem("token", res.data.token);
-      localStorage.setItem("name", res.data.user.name);
-      localStorage.setItem("role", res.data.user.role);
-      localStorage.setItem("email", res.data.user.email);
-      localStorage.setItem("profilePicture", res.data.user.profilePicture || "");
+      localStorage.setItem("name", user.name);
+      localStorage.setItem("role", user.role);
+      localStorage.setItem("email", user.email);
+      localStorage.setItem("profilePicture", user.profilePicture || "");
 
-   
-
-      // Redirect based on role (case-insensitive)
-      if (role.toLowerCase() === "librarian") navigate("/admin/dashboard");
-      else if (role.toLowerCase() === "borrower") navigate("/user/dashboard");
+      // Role-based navigation
+      const role = user.role?.toLowerCase();
+      if (role === "librarian") navigate("/admin/dashboard");
+      else if (role === "borrower") navigate("/user/dashboard");
       else setErrorMessage("Unknown role: Access denied");
+
     } catch (err) {
       console.error("Login Error:", err);
       setErrorMessage(
@@ -67,7 +70,6 @@ const Login = () => {
       setLoading(false);
     }
   };
-  
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100">

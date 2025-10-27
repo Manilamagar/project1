@@ -3,7 +3,7 @@ import axios from "axios";
 import React, { useState, useEffect } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import Logo from "../../assets/logo.jpg"; // Adjust path as needed
-import defaultAvatar from '../../assets/DefaultAvatar.png';  // Adjust path as needed
+import defaultAvatar from '../../assets/DefaultAvatar.jpeg';  // Adjust path as needed
 
 const Navbar = ({ searchQuery, setSearchQuery }) => {
   const navigate = useNavigate();

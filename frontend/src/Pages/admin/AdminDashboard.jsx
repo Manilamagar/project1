@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from "react";
-import Logo from "../../assets/logo.png";
-import defaultAvatar from "../../assets/DefaultAvatar.png";
+import Logo from "../../assets/logo.jpg";
+import defaultAvatar from "../../assets/DefaultAvatar.jpeg";
 import { Link, useNavigate } from "react-router-dom";
-import { MenuIcon } from "@heroicons/react/outline";
 import axios from "axios";
+import { MenuIcon } from "@heroicons/react/outline";
 
-const API_BASE_URL = "http://localhost:5000"; // Adjust if needed
+const API_BASE_URL = "http://localhost:5001"; // Adjust if needed
 
 const Dashboard = () => {
   const navigate = useNavigate();
